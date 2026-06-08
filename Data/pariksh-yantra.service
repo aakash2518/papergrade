@@ -1,0 +1,17 @@
+[Unit]
+Description=Pariksh Yantra Evaluation Server
+After=network.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/Papergrade/Data
+Environment="GOOGLE_API_KEY=your_gemini_api_key"
+Environment="SUPABASE_URL=your_supabase_url"
+Environment="SUPABASE_ANON_KEY=your_supabase_anon_key"
+ExecStart=/root/Papergrade/Data/venv/bin/gunicorn -w 2 -b 0.0.0.0:5000 evaluation_server:app
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=multi-user.target

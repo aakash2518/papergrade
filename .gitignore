@@ -1,0 +1,86 @@
+# ============================
+# Environment & Secrets
+# ============================
+.env
+.env.*
+.env*.local
+api_keys.txt
+*credentials*.json
+firebase-adminsdk*.json
+service-account*.json
+
+# ============================
+# Node.js / Next.js
+# ============================
+node_modules/
+.next/
+out/
+build/
+dist/
+.vercel/
+.cache/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# Python / Backend
+# ============================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+.venv/
+env/
+ENV/
+pip-log.txt
+pip-delete-this-directory.txt
+*.egg-info/
+dist/
+.eggs/
+
+# ============================
+# Data & Uploads (local only)
+# ============================
+Data/downloads/
+Data/Output/
+Data/answer sheets/
+Data/__pycache__/
+Example_Upload/
+
+# ============================
+# IDE & OS
+# ============================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ============================
+# Logs
+# ============================
+*.log
+logs/
+
+# ============================
+# Test & misc temp files
+# ============================
+app/text.txt
+supabase/java.java
+
+# ============================
+# Actual Exam Data (local only — do not commit real papers)
+# ============================
+Data/*.pdf
+Data/answer_key.pdf
+Data/question_paper.pdf
